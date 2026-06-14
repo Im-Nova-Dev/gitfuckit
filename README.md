@@ -2,8 +2,9 @@
 command i use to be a good dev
 
 
-
+#### Custom command: gitfuckit
 ```
+
 gitfuckit() {
   echo "→ gitfuckit: staging all changes (git add .)"
   git add . || { echo "git add failed"; return 1; }
