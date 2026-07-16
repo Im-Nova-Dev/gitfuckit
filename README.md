@@ -1,5 +1,5 @@
 # gitfuckit
-command i use to be a good dev
+command i use when i just want to use github to save my code
 
 
 #### Custom command: gitfuckit
